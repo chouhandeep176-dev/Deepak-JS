@@ -1,0 +1,1 @@
+alert("hey, script got added :)")

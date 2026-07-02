@@ -1,0 +1,35 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #2d2d2d;
+  color: white;
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  width: 20rem;
+  height: 20rem;
+  background-color: white;
+  border-radius: 3rem;
+  box-shadow: 8px 8px 15px 5px rgb(189, 189, 189);
+
+  transition: all;
+  transition-duration: 350ms;
+}
+
+.changedState {
+  background-color: cyan;
+  width: 25rem;
+  height: 10rem;
+  transform: rotate(90deg);
+}

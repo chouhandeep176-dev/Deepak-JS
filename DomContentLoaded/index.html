@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color: #2d2d2d">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading script dynamically</title>
+    <script>
+
+      function addScript(url){
+          let customScript = document.createElement("script");
+          customScript.src = url;
+          body.insertAdjacentElement('beforeend', customScript)
+      }
+
+      let url = "dynamicScrirpt.js";
+
+      document.addEventListener('DOMContentLoaded', () => {
+      addScript(url);
+    });
+    </script>
+  </head>
+  <body id="body">
+    <h1 style="color: white">hello World!</h1>
+
+    <!-- there should be script tag  -->
+  </body>
+</html>

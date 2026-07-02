@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>modify DOM nodes</title>
+    <style>
+      body {
+        background-color: #151515;
+        color: #f1f1f1;
+      }
+      .description{
+        background-color: rgb(235, 109, 109);
+        padding: 1rem;
+        border: 2px solid rgb(255, 255, 255);
+      }
+      .listItems{
+        list-style-type: none;
+        background-color: white;
+        margin: .5rem 0rem 0rem 0rem;
+        padding: .3rem;
+        display: inline-block;
+         border: 2px solid rgb(47, 153, 198);
+         border-radius: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="node">
+      <p class="description">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptate
+        maiores adipisci soluta ullam aperiam nisi cumque rerum natus beatae
+        nulla.
+      </p>
+      <a href="#go"> GO </a>
+      <ul id="list">
+        <li class="listItems" >item-1</li>
+        <li id="list-item-2" class="listItems" >item-2</li>
+        <li class="listItems" >item-3</li>
+        <li class="listItems" >item-4</li>
+      </ul>
+    </div>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>

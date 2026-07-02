@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>create a DOM node</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        font-family: sans-serif;
+      }
+
+      body {
+        width: 100vw;
+        background-color: #2d2d2d;
+        color: white;
+      }
+
+      .list-item {
+        margin-top: 3rem;
+        padding: .5rem;
+        background-color: rgb(126, 126, 126);
+        border: 2px solid white;
+        border-radius: .2rem .5rem;
+      }
+      #un-list{
+        margin-left: 3rem;
+        width: 100%;
+        display: flex;
+        gap: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <ul id="un-list">
+      <li class="list-item">home</li>
+      <li class="list-item">about</li>
+      <li class="list-item">store</li>
+      <li class="list-item">contact us</li>
+    </ul>
+
+    <script src="script.js"></script>
+  </body>
+</html>

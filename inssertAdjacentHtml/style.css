@@ -1,0 +1,41 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #2d2d2d;
+  color: white;
+  width: 100vw;
+  height: 100vh;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.list-of-fruits-container {
+  width: 35vw;
+  height:95vh;
+
+  flex-direction: column;
+  border: 2px solid green;
+}
+
+.fruit-list {
+    color: #5dafe3;
+}
+
+.fruit-list+ul {
+    width: 10rem;
+    border: 2px solid yellow;
+}
+
+.fruit-list+ul li {
+    line-height: 2rem;
+    color: rgb(246, 175, 240);
+}

@@ -1,0 +1,39 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #282828;
+  color: white;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+}
+
+.paragraphs {
+    background-color: #ef8b8b;
+    padding: 1rem .5rem;
+}
+
+.darkMode{
+    padding: 1rem .5rem;
+    background-color: black;
+    color: seashell;
+}
+
+.lightMode{
+    padding: 1rem .5rem;
+    background-color: rgb(215, 215, 215);
+    color: rgb(19, 19, 19);
+}

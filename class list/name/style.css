@@ -1,0 +1,36 @@
+body{
+    background-color: #2a2a2a;
+}
+
+.lightMode{
+    background-color: #f1f1f1;
+    color: black;
+    padding: .3rem;
+}
+
+.darkMode{
+    background-color: #000000;
+    color: rgb(248, 248, 248);
+    padding: .3rem;
+}
+
+.warmMode{
+    background-color: #cfcc78;
+    color: rgb(84, 84, 84);
+    padding: .3rem;
+}
+
+.textStyle{
+    font-size: 1.3rem;
+    text-shadow: 2px 2px 5px 3px;
+    font-weight: 800;
+}
+
+.borderStyle{
+    border: 2px solid red;
+    border-radius: 25px;
+}
+
+.paddingStyle{
+    padding: 1rem;
+}

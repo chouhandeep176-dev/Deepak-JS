@@ -1,0 +1,35 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(90deg, #c7f3f5 0%, #8ef7de 100%);
+}
+
+.container {
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+}
+
+.un-list {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 0.5rem;
+  border-radius: 0.5rem;
+
+  background-color: #27c7ba;
+  color: white;
+}
+
+.list-items {
+  list-style: none;
+}
